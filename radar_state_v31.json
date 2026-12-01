@@ -11012,6 +11012,70 @@
       "penetration_quality": null,
       "penetration_reason": null,
       "reason_code": "TRIGGER_RETEST_FAILED"
+    },
+    {
+      "key": "CONT:L:1796119200",
+      "setup_key": "CONT:L:1796119200",
+      "first_time": 1796122742,
+      "first_time_iso": "2026-12-01T10:59:02+00:00",
+      "time": 1796122742,
+      "time_iso": "2026-12-01T10:59:02+00:00",
+      "side": "LONG",
+      "type": "PULLBACK",
+      "engine_version": "LASER_SIGNAL_4_1_STRUCTURE_FIRST",
+      "reason": "回踩距離均線太遠",
+      "trigger": 61066.7,
+      "price": 61286.9,
+      "block_count": 1,
+      "volume_ratio": 1.0140402185066715,
+      "space_r": 0.002087639088954293,
+      "extension_atr": 0.9620521782549182,
+      "context_class": "UNASSESSED",
+      "context_reason": "PULLBACK_FAR_FROM_EMA",
+      "trigger_freshness": "STALE",
+      "trigger_age_min": 12.033333333333333,
+      "geometry_class": "POOR",
+      "quality_decision": null,
+      "quality_reason": null,
+      "entry_timing": null,
+      "entry_timing_reason": null,
+      "feasibility_class": null,
+      "feasibility_reason": null,
+      "penetration_quality": null,
+      "penetration_reason": null,
+      "reason_code": "PULLBACK_FAR_FROM_EMA"
+    },
+    {
+      "key": "BOZ:L:1796117400:1796117400:61288",
+      "setup_key": "BOZ:L:1796117400:1796117400:61288",
+      "first_time": 1796122742,
+      "first_time_iso": "2026-12-01T10:59:02+00:00",
+      "time": 1796122742,
+      "time_iso": "2026-12-01T10:59:02+00:00",
+      "side": "LONG",
+      "type": "BREAKOUT",
+      "engine_version": "LASER_SIGNAL_4_1_STRUCTURE_FIRST",
+      "reason": "突破尚未確認",
+      "trigger": 61287.9,
+      "price": 61286.9,
+      "block_count": 1,
+      "volume_ratio": 1.0140402185066715,
+      "space_r": null,
+      "extension_atr": -0.004368992635126699,
+      "context_class": "UNASSESSED",
+      "context_reason": "BREAKOUT_NOT_ACCEPTED",
+      "trigger_freshness": null,
+      "trigger_age_min": null,
+      "geometry_class": null,
+      "quality_decision": null,
+      "quality_reason": null,
+      "entry_timing": null,
+      "entry_timing_reason": null,
+      "feasibility_class": null,
+      "feasibility_reason": null,
+      "penetration_quality": null,
+      "penetration_reason": null,
+      "reason_code": "BREAKOUT_NOT_ACCEPTED"
     }
   ],
   "prepare_seen": [
@@ -11105,7 +11169,8 @@
     "BOZ:S:1795120200:1795131000:61712",
     "BOZ:S:1795156200:1795161600:61671",
     "BOZ:L:1795464900:1795469400:61444",
-    "BOZ:S:1795539600:1795539600:59232"
+    "BOZ:S:1795539600:1795539600:59232",
+    "BOZ:L:1796117400:1796117400:61288"
   ],
   "formal_seen": [
     "CONT:L:1791284400",
@@ -11135,8 +11200,41 @@
     "BOZ:L:1792627200:1792627200:84267",
     "BOZ:S:1792834200:1792834200:80390"
   ],
-  "next_prepare_id": 92,
-  "prepare_active": [],
+  "next_prepare_id": 93,
+  "prepare_active": [
+    {
+      "id": 92,
+      "setup_key": "BOZ:L:1796117400:1796117400:61288",
+      "side": "LONG",
+      "trigger_type": "結構突破",
+      "opened_at": 1796122742,
+      "opened_iso": "2026-12-01T10:59:02+00:00",
+      "prepare_price": 61286.9,
+      "trigger": 61287.9,
+      "atr_open": 228.88571428571439,
+      "trend_1h": "BULL",
+      "ema_position": "偏離",
+      "ema_distance_atr": 3.3051037838551065,
+      "volume_ratio": 1.0140402185066715,
+      "regime": "TREND",
+      "oi_dir": "UP",
+      "cvd_dir": "FLAT",
+      "formal_promoted": false,
+      "formal_trade_id": null,
+      "formal_at": null,
+      "formal_delay_min": null,
+      "status": "WATCHING",
+      "best_price": 61286.9,
+      "worst_price": 61286.9,
+      "mfe_atr": 0.0,
+      "mae_atr": 0.0,
+      "mfe_atr_30": null,
+      "mae_atr_30": null,
+      "mfe_atr_60": null,
+      "mae_atr_60": null,
+      "duration_min": 0
+    }
+  ],
   "prepare_history": [
     {
       "id": 1,
@@ -14235,10 +14333,6 @@
   ],
   "oi_history": [
     {
-      "time": 1795484674,
-      "value": 29778.59120000009
-    },
-    {
       "time": 1795520266,
       "value": 30805.158300000112
     },
@@ -14317,27 +14411,14 @@
     {
       "time": 1796077402,
       "value": 33839.83410000015
+    },
+    {
+      "time": 1796122740,
+      "value": 34451.195800000154
     }
   ],
   "news": {
     "seen": [
-      "9152749d114222a3",
-      "f80eb1f232e27455",
-      "05fc5e5672d7e5b6",
-      "26de72031ac94378",
-      "5ea120a65e2375f4",
-      "9a4d00065ff1d561",
-      "eb92a3d059610a1f",
-      "37a95f96c5a65af1",
-      "a5d5c06356b2d226",
-      "cdbe8fed40a19dce",
-      "5714a4a6952628cc",
-      "5b348c46fbeae506",
-      "ec48e723888064a5",
-      "6b6e63b287505f39",
-      "ddc00cb46bb4aee7",
-      "a754fe8926e0e82d",
-      "32d443516c57520d",
       "533e5a5f6b342c7f",
       "8029f58f12aaf69b",
       "8421bacd1c47ff9d",
@@ -14820,12 +14901,31 @@
       "13fcdaf87e156367",
       "c38e2aa59dc95ea0",
       "d6a0128b4968344e",
-      "d26a4ed2952fd08f"
+      "d26a4ed2952fd08f",
+      "a0b86a10abf7216b",
+      "6626e64aef887267",
+      "4da0a12066b27cb2",
+      "006f4dee195a48bd",
+      "bc3a6ece95dd02e8",
+      "c5041b1ed3e6c387",
+      "7b8c64e9d7a4681e",
+      "ac5163285a365251",
+      "5244908b7689a88f",
+      "46af61f9e075aa94",
+      "1ed22c96ff0fb8d0",
+      "0c1dcbb054ebc3da",
+      "3d7bf9a7ebbf8632",
+      "0cc240ac31aa0a9c",
+      "b5fe6ab820a8c155",
+      "4dd66bb51de0368b",
+      "ac21ccf58b054ec7"
     ],
-    "last_notify": 1795792645,
-    "recent_topics": {}
+    "last_notify": 1796122741,
+    "recent_topics": {
+      "市場安全風險:偏空": 1796122741
+    }
   },
-  "last_event_scan": 1796077380,
+  "last_event_scan": 1796122680,
   "setup_lifecycle": [
     {
       "setup_key": "CONT:L:1791270000",
@@ -34058,14 +34158,46 @@
       "status": "DETECTED",
       "last_note": "非本輪主要 thesis，僅內部追蹤",
       "block_count": 0
+    },
+    {
+      "setup_key": "CONT:L:1796119200",
+      "side": "LONG",
+      "type": "PULLBACK",
+      "label": "回踩再啟動",
+      "trigger": 61066.7,
+      "defense": 60888.0,
+      "first_seen": 1796122742,
+      "first_seen_iso": "2026-12-01T10:59:02+00:00",
+      "last_seen": 1796122742,
+      "last_seen_iso": "2026-12-01T10:59:02+00:00",
+      "last_price": 61286.9,
+      "status": "DETECTED",
+      "last_note": "非本輪主要 thesis，僅內部追蹤",
+      "block_count": 1
+    },
+    {
+      "setup_key": "BOZ:L:1796117400:1796117400:61288",
+      "side": "LONG",
+      "type": "BREAKOUT",
+      "label": "結構突破",
+      "trigger": 61287.9,
+      "defense": 60782.9,
+      "first_seen": 1796122742,
+      "first_seen_iso": "2026-12-01T10:59:02+00:00",
+      "last_seen": 1796122742,
+      "last_seen_iso": "2026-12-01T10:59:02+00:00",
+      "last_price": 61286.9,
+      "status": "PREPARED",
+      "last_note": "進入準備距離",
+      "block_count": 1
     }
   ],
   "active_thesis": {
-    "side": "SHORT",
-    "setup_key": "BOZ:S:1795539600:1795539600:59232",
+    "side": "LONG",
+    "setup_key": "BOZ:L:1796117400:1796117400:61288",
     "source": "PREPARE",
     "context_class": "CONSISTENT",
-    "updated_at": 1795580864,
-    "updated_iso": "2026-11-25T04:27:44+00:00"
+    "updated_at": 1796122742,
+    "updated_iso": "2026-12-01T10:59:02+00:00"
   }
 }
