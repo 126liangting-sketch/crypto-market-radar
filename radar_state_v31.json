@@ -11332,6 +11332,38 @@
       "penetration_quality": null,
       "penetration_reason": null,
       "reason_code": "BREAKOUT_NOT_ACCEPTED"
+    },
+    {
+      "key": "CONT:S:1796418000",
+      "setup_key": "CONT:S:1796418000",
+      "first_time": 1796424463,
+      "first_time_iso": "2026-12-04T22:47:43+00:00",
+      "time": 1796424463,
+      "time_iso": "2026-12-04T22:47:43+00:00",
+      "side": "SHORT",
+      "type": "PULLBACK",
+      "engine_version": "LASER_SIGNAL_4_1_STRUCTURE_FIRST",
+      "reason": "回踩距離均線太遠",
+      "trigger": 48261.6,
+      "price": 45689.9,
+      "block_count": 1,
+      "volume_ratio": 4.0,
+      "space_r": null,
+      "extension_atr": 3.332543480474277,
+      "context_class": "UNASSESSED",
+      "context_reason": "PULLBACK_FAR_FROM_EMA",
+      "trigger_freshness": "AGING",
+      "trigger_age_min": 11.716666666666667,
+      "geometry_class": "POOR",
+      "quality_decision": null,
+      "quality_reason": null,
+      "entry_timing": null,
+      "entry_timing_reason": null,
+      "feasibility_class": null,
+      "feasibility_reason": null,
+      "penetration_quality": null,
+      "penetration_reason": null,
+      "reason_code": "PULLBACK_FAR_FROM_EMA"
     }
   ],
   "prepare_seen": [
@@ -14648,23 +14680,14 @@
     {
       "time": 1796399672,
       "value": 36871.27320000019
+    },
+    {
+      "time": 1796424462,
+      "value": 35870.49570000017
     }
   ],
   "news": {
     "seen": [
-      "caf18fa5c95d97ec",
-      "16864c6c7316006c",
-      "6bf7d5340d04cc12",
-      "9efb40527c4e3220",
-      "955a6f7653219840",
-      "ddc216a121267fcf",
-      "525ef0f5368430dd",
-      "37467e5ae0aa22f8",
-      "ef3277a4972a8090",
-      "9788d6b07441e1ab",
-      "edc6eeeabb710c8e",
-      "07171e3d5e717395",
-      "fe0fd509ff9d088c",
       "2870bb35b91a28de",
       "da4818069e89a3f1",
       "db68078c42a71055",
@@ -15151,12 +15174,25 @@
       "5fc38c486fdf5db7",
       "2589efe8f5ddb695",
       "598b110b014ffc05",
-      "49e1eba04de1fe5c"
+      "49e1eba04de1fe5c",
+      "080afeb9991d7fba",
+      "1680dafcc235d51b",
+      "656351a23bdd13da",
+      "2cc7d4c9afc4acd9",
+      "b884782fe6faa5ec",
+      "38a62ae65fcabfb0",
+      "688566187596ce79",
+      "3da2b0ff3f0d96fa",
+      "c5bf4cf30b1e4fee",
+      "7fe02913ad2b9518",
+      "896c3274c1602028",
+      "70314eaf4f388142",
+      "c4573eac914078b1"
     ],
     "last_notify": 1796122741,
     "recent_topics": {}
   },
-  "last_event_scan": 1796399640,
+  "last_event_scan": 1796424420,
   "setup_lifecycle": [
     {
       "setup_key": "CONT:L:1791270000",
@@ -34610,6 +34646,38 @@
       "last_seen": 1796399673,
       "last_seen_iso": "2026-12-04T15:54:33+00:00",
       "last_price": 51271.0,
+      "status": "DETECTED",
+      "last_note": "非本輪主要 thesis，僅內部追蹤",
+      "block_count": 0
+    },
+    {
+      "setup_key": "CONT:S:1796418000",
+      "side": "SHORT",
+      "type": "PULLBACK",
+      "label": "回踩再啟動",
+      "trigger": 48261.6,
+      "defense": 48873.4,
+      "first_seen": 1796424463,
+      "first_seen_iso": "2026-12-04T22:47:43+00:00",
+      "last_seen": 1796424463,
+      "last_seen_iso": "2026-12-04T22:47:43+00:00",
+      "last_price": 45689.9,
+      "status": "DETECTED",
+      "last_note": "非本輪主要 thesis，僅內部追蹤",
+      "block_count": 1
+    },
+    {
+      "setup_key": "CONT:L:1796418900",
+      "side": "LONG",
+      "type": "PULLBACK",
+      "label": "回踩再啟動",
+      "trigger": 48639.7,
+      "defense": 47778.2,
+      "first_seen": 1796424463,
+      "first_seen_iso": "2026-12-04T22:47:43+00:00",
+      "last_seen": 1796424463,
+      "last_seen_iso": "2026-12-04T22:47:43+00:00",
+      "last_price": 45689.9,
       "status": "DETECTED",
       "last_note": "非本輪主要 thesis，僅內部追蹤",
       "block_count": 0
