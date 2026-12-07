@@ -54,12 +54,12 @@
       "tp1_r": 1.0,
       "tp2_r": null,
       "mfe_r": 0.0,
-      "mae_r": 0.0,
+      "mae_r": 0.5806502848496755,
       "tp1_hit": false,
       "tp2_hit": false,
       "best_price": 46299.6,
-      "worst_price": 46299.6,
-      "duration_min": 0
+      "worst_price": 46646.9,
+      "duration_min": 357
     }
   ],
   "history": [
