@@ -19982,5 +19982,37 @@
     "status": "DETECTED",
     "last_note": "非本輪主要 thesis，僅內部追蹤",
     "block_count": 0
+  },
+  {
+    "setup_key": "CONT:L:1796707800",
+    "side": "LONG",
+    "type": "PULLBACK",
+    "label": "回踩再啟動",
+    "trigger": 47384.4,
+    "defense": 47178.6,
+    "first_seen": 1796713542,
+    "first_seen_iso": "2026-12-08T07:05:42+00:00",
+    "last_seen": 1796713542,
+    "last_seen_iso": "2026-12-08T07:05:42+00:00",
+    "last_price": 47658.9,
+    "status": "DETECTED",
+    "last_note": "非本輪主要 thesis，僅內部追蹤",
+    "block_count": 1
+  },
+  {
+    "setup_key": "BOZ:L:1796677200:1796708700:47756",
+    "side": "LONG",
+    "type": "BREAKOUT",
+    "label": "結構突破",
+    "trigger": 47756.0,
+    "defense": 47178.6,
+    "first_seen": 1796713542,
+    "first_seen_iso": "2026-12-08T07:05:42+00:00",
+    "last_seen": 1796713542,
+    "last_seen_iso": "2026-12-08T07:05:42+00:00",
+    "last_price": 47658.9,
+    "status": "DETECTED",
+    "last_note": "非本輪主要 thesis，僅內部追蹤",
+    "block_count": 0
   }
 ]
