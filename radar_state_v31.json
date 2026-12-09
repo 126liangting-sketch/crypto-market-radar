@@ -11907,6 +11907,38 @@
       "penetration_quality": null,
       "penetration_reason": null,
       "reason_code": "TRIGGER_RETEST_FAILED"
+    },
+    {
+      "key": "BOZ:S:1796763600:1796765400:47371",
+      "setup_key": "BOZ:S:1796763600:1796765400:47371",
+      "first_time": 1796789533,
+      "first_time_iso": "2026-12-09T04:12:13+00:00",
+      "time": 1796789533,
+      "time_iso": "2026-12-09T04:12:13+00:00",
+      "side": "SHORT",
+      "type": "BREAKOUT",
+      "engine_version": "LASER_SIGNAL_4_1_STRUCTURE_FIRST",
+      "reason": "穿越觸發價後未能守住",
+      "trigger": 47371.1,
+      "price": 47469.3,
+      "block_count": 1,
+      "volume_ratio": 1.302467831514357,
+      "space_r": null,
+      "extension_atr": -0.37164792387545076,
+      "context_class": "UNASSESSED",
+      "context_reason": "TRIGGER_RETEST_FAILED",
+      "trigger_freshness": "STALE",
+      "trigger_age_min": 11.216666666666667,
+      "geometry_class": null,
+      "quality_decision": null,
+      "quality_reason": null,
+      "entry_timing": null,
+      "entry_timing_reason": null,
+      "feasibility_class": null,
+      "feasibility_reason": null,
+      "penetration_quality": null,
+      "penetration_reason": null,
+      "reason_code": "TRIGGER_RETEST_FAILED"
     }
   ],
   "prepare_seen": [
@@ -15263,18 +15295,14 @@
     {
       "time": 1796758042,
       "value": 30893.762100000073
+    },
+    {
+      "time": 1796789532,
+      "value": 30449.76750000008
     }
   ],
   "news": {
     "seen": [
-      "24b897a44467e90f",
-      "85b0ae3e6fb177c2",
-      "595ce09aa091625f",
-      "a702a7b3b553973c",
-      "ae2f221325743370",
-      "2e55bf2546cf0f6c",
-      "af13a6f837f70df4",
-      "ad65ca2d651d1188",
       "e06f60a12d7504f4",
       "9c8981b5262eff29",
       "e705a49313c5b4ca",
@@ -15766,14 +15794,22 @@
       "7af38edd1f11ea6b",
       "a09e884125f0ba31",
       "72b5de1f448e1c21",
-      "82498988626a7645"
+      "82498988626a7645",
+      "e839fc149c8d2b32",
+      "7e7ce3b5f6bb808b",
+      "a790377dc50d6b66",
+      "2dc49042005e82f0",
+      "b6964c9cb28469be",
+      "9fe2b79e587fc583",
+      "cf728ecded598949",
+      "c0aa1948a96295a5"
     ],
     "last_notify": 1796758043,
     "recent_topics": {
       "ETF 流入:偏多": 1796758043
     }
   },
-  "last_event_scan": 1796758020,
+  "last_event_scan": 1796789520,
   "setup_lifecycle": [
     {
       "setup_key": "CONT:L:1791270000",
@@ -35851,6 +35887,54 @@
       "last_seen": 1796758043,
       "last_seen_iso": "2026-12-08T19:27:23+00:00",
       "last_price": 47507.0,
+      "status": "DETECTED",
+      "last_note": "非本輪主要 thesis，僅內部追蹤",
+      "block_count": 0
+    },
+    {
+      "setup_key": "BOZ:S:1796763600:1796765400:47371",
+      "side": "SHORT",
+      "type": "BREAKOUT",
+      "label": "結構突破",
+      "trigger": 47371.1,
+      "defense": 47560.0,
+      "first_seen": 1796789533,
+      "first_seen_iso": "2026-12-09T04:12:13+00:00",
+      "last_seen": 1796789533,
+      "last_seen_iso": "2026-12-09T04:12:13+00:00",
+      "last_price": 47469.3,
+      "status": "DETECTED",
+      "last_note": "非本輪主要 thesis，僅內部追蹤",
+      "block_count": 1
+    },
+    {
+      "setup_key": "CONT:L:1796779800",
+      "side": "LONG",
+      "type": "PULLBACK",
+      "label": "回踩再啟動",
+      "trigger": 47556.0,
+      "defense": 47335.3,
+      "first_seen": 1796789533,
+      "first_seen_iso": "2026-12-09T04:12:13+00:00",
+      "last_seen": 1796789533,
+      "last_seen_iso": "2026-12-09T04:12:13+00:00",
+      "last_price": 47469.3,
+      "status": "DETECTED",
+      "last_note": "非本輪主要 thesis，僅內部追蹤",
+      "block_count": 0
+    },
+    {
+      "setup_key": "BOZ:L:1796765400:1796777100:47588",
+      "side": "LONG",
+      "type": "BREAKOUT",
+      "label": "結構突破",
+      "trigger": 47588.1,
+      "defense": 47333.6,
+      "first_seen": 1796789533,
+      "first_seen_iso": "2026-12-09T04:12:13+00:00",
+      "last_seen": 1796789533,
+      "last_seen_iso": "2026-12-09T04:12:13+00:00",
+      "last_price": 47469.3,
       "status": "DETECTED",
       "last_note": "非本輪主要 thesis，僅內部追蹤",
       "block_count": 0
